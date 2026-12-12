@@ -1,0 +1,12 @@
+/renders/
+/assets/extensions/
+/previews/*
+!/previews/cover.jpg
+!/previews/final.jpg
+!/previews/final.csv
+!/previews/final_gpu.csv
+!/previews/animatic.mp4
+/output/*.mp4
+*.blend[0-9]*
+__pycache__/
+.env*
